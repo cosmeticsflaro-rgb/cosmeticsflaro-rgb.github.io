@@ -1,0 +1,13 @@
+node_modules
+dist
+*.local
+*.tsbuildinfo
+.DS_Store
+.vite
+.env*
+
+# Internal working files: kept on the computer, not published
+/docs/
+/MISSING_ASSETS.md
+/*.docx
+/IMG_4793.JPG.jpeg
