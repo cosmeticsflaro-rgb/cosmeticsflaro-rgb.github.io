@@ -73,12 +73,82 @@ export type AttributeId = (typeof attributes)[number]["id"];
 export const directions = {
   heading: "Directions for use",
   full: "Apply to wet hair and scalp. Gently massage to create a lather. Rinse thoroughly. Repeat if necessary. For best results, use regularly.",
+  /**
+   * Client change: the visual steps follow the client's "How to use" image
+   * (source-media/Usage_Method.jpeg), cropped into one photo per step. The
+   * .docx wording above stays in the product accordion and the FAQ.
+   */
   steps: [
-    { title: "Apply to wet hair and scalp.", image: "how-to-1-apply.jpg" },
-    { title: "Gently massage to create a lather.", image: "how-to-2-lather.jpg" },
-    { title: "Rinse thoroughly. Repeat if necessary.", image: "how-to-3-rinse.jpg" },
+    {
+      name: "Pour",
+      text: "Take a coin-sized amount.",
+      image: "how-to-1-pour.jpg",
+      alt: "A hand pours FLARO Revitalize & Strengthen Shampoo from the bottle into the other palm.",
+    },
+    {
+      name: "Massage",
+      text: "Gently massage onto wet scalp.",
+      image: "how-to-2-massage.jpg",
+      alt: "Fingertips work shampoo lather into wet hair at the scalp, with a FLARO bottle on the shelf beside them.",
+    },
+    {
+      name: "Rinse",
+      text: "Rinse thoroughly with clean water.",
+      image: "how-to-3-rinse.jpg",
+      alt: "A man rinses shampoo from his hair under the shower, eyes closed, with a FLARO bottle on the ledge behind him.",
+    },
   ],
   note: "For best results, use regularly.",
+} as const;
+
+/**
+ * Client-supplied Instagram creator videos (promotional collaborations).
+ * Videos and English captions are in public/videos, posters in public/images.
+ * Captions were transcribed from the audio and checked against the text shown
+ * in each video. `onScreenCaptions` marks videos that already show their
+ * speech as text, so the caption track starts switched off for those.
+ */
+export const creatorVideos = {
+  heading: "Seen on Instagram",
+  intro: "Creators try FLARO Revitalize & Strengthen Shampoo in their own hair routines.",
+  disclosure: "These videos are promotional collaborations with the creators shown.",
+  items: [
+    {
+      handle: "preetifalkechoreography",
+      slug: "preetifalkechoreography",
+      seconds: 38,
+      summary: "Tries it on wash day.",
+      onScreenCaptions: false,
+    },
+    {
+      handle: "dhruviparmr",
+      slug: "dhruviparmr",
+      seconds: 28,
+      summary: "Explains the four key ingredients.",
+      onScreenCaptions: true,
+    },
+    {
+      handle: "riva.tanwar",
+      slug: "riva-tanwar",
+      seconds: 28,
+      summary: "For hair that feels limp.",
+      onScreenCaptions: true,
+    },
+    {
+      handle: "ca_nandinijagtani_",
+      slug: "ca-nandinijagtani",
+      seconds: 37,
+      summary: "On chemically treated hair.",
+      onScreenCaptions: true,
+    },
+    {
+      handle: "palak_middhaa",
+      slug: "palak-middhaa",
+      seconds: 36,
+      summary: "Adds it to her routine.",
+      onScreenCaptions: true,
+    },
+  ],
 } as const;
 
 /** [C-07] Full ingredient list. */

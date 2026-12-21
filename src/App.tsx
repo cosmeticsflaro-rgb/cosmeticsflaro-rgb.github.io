@@ -7,6 +7,7 @@ import { About } from "./components/About";
 import { ProductSection } from "./components/ProductSection";
 import { Ingredients } from "./components/Ingredients";
 import { HowToUse } from "./components/HowToUse";
+import { CreatorVideos } from "./components/CreatorVideos";
 import { Reviews } from "./components/Reviews";
 import { Faq } from "./components/Faq";
 import { ProductInformation } from "./components/ProductInformation";
@@ -45,6 +46,7 @@ export default function App() {
         <ProductSection buyRef={productBuy} />
         <Ingredients />
         <HowToUse />
+        <CreatorVideos />
         <Reviews />
         <Faq />
         <ProductInformation />

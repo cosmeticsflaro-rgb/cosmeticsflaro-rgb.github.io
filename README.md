@@ -24,6 +24,7 @@ npm run preview    # serve the production build at http://localhost:4173
 | All page copy | `src/content/flaro.ts` |
 | Product gallery list (files, order, alt text) | `src/content/flaro.ts` → `productGallery` |
 | Photos | `public/images/` (replace a file using the same name) |
+| Instagram creator videos (order, handles, short descriptions) | `src/content/flaro.ts` → `creatorVideos`; files in `public/videos/` |
 | Colours, fonts, type scale | `src/index.css` (`@theme` block) |
 | Page sections | `src/components/*.tsx`, assembled in `src/App.tsx` |
 | SEO tags, JSON-LD, robots/sitemap (generated at build) | `plugins/seo.ts` |
@@ -67,9 +68,24 @@ Checked in headless Chrome at 1440×900, 768×1024, 390×844 and 375×667:
 - the FAQ accordion works with Enter / Space / Arrow keys / Home / End;
 - the mobile menu closes on Escape and returns focus to its button;
 - the sticky bar appears after the hero and hides wherever another buy button is on screen;
+- creator videos load nothing until pressed, play with sound on a tap, pause each other, and have English captions;
 - `prefers-reduced-motion` turns off the hero animation;
 - `Product` and `FAQPage` JSON-LD are present in the static HTML.
 
-## Photo credits
+## Instagram creator videos
 
-The three "Directions for use" scenes are based on photos by Karola G on Pexels ([1](https://www.pexels.com/photo/woman-under-shower-5241034/), [2](https://www.pexels.com/photo/woman-washing-her-hair-5241036/), [3](https://www.pexels.com/photo/woman-rinsing-her-hair-5241048/)), used under the [Pexels License](https://www.pexels.com/license/).
+The "Seen on Instagram" section plays five creator videos. Each one has three files:
+
+- `public/videos/creator-<name>.mp4`: H.264, 540 × 960, about 3–6 MB;
+- `public/videos/creator-<name>.en.vtt`: English captions;
+- `public/images/creator-<name>-poster.jpg` / `.webp`: the still shown before playback.
+
+Nothing downloads until a visitor presses play, and only one video plays at a time.
+
+**Adding a video:**
+
+1. Convert it to H.264 MP4. Phone and Instagram exports are often HEVC, which many Android phones and browsers can't play.
+2. Add the files above.
+3. Add an entry to `creatorVideos` in `src/content/flaro.ts`.
+
+The original, full-size files are kept outside the repo.

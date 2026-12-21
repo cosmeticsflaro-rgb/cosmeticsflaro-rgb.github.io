@@ -11,3 +11,6 @@ dist
 /MISSING_ASSETS.md
 /*.docx
 /IMG_4793.JPG.jpeg
+
+# Original client files (large videos, source artwork): kept on the computer
+/source-media/
