@@ -1,7 +1,9 @@
 import { useEffect, useRef, useState } from "react";
-import { Play } from "lucide-react";
+import { ArrowUpRight, Play } from "lucide-react";
 import { creatorVideos } from "../content/flaro";
 import { hasImage, imageSrc } from "../lib/images";
+import { NEW_TAB_HINT, site } from "../config/site";
+import { InstagramIcon } from "./InstagramIcon";
 
 type Item = (typeof creatorVideos.items)[number];
 
@@ -117,6 +119,22 @@ export function CreatorVideos() {
           <div className="lg:col-span-5">
             <p className="measure leading-relaxed text-mist sm:text-lg">{creatorVideos.intro}</p>
             <p className="mt-3 border-t border-smoke pt-3 text-sm font-medium text-mist">{creatorVideos.disclosure}</p>
+            <a
+              href={site.instagram.url}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="mt-5 inline-flex min-h-11 items-start gap-2.5 py-2.5 font-semibold text-bottle underline decoration-smoke underline-offset-4 transition-colors hover:decoration-bottle"
+            >
+              <InstagramIcon className="mt-0.5 size-5 shrink-0" />
+              <span>
+                Follow @{site.instagram.handle} on{" "}
+                <span className="whitespace-nowrap">
+                  Instagram
+                  <ArrowUpRight aria-hidden="true" className="ml-1.5 inline size-4 align-[-0.15em]" strokeWidth={2} />
+                </span>
+                <span className="sr-only"> {NEW_TAB_HINT}</span>
+              </span>
+            </a>
           </div>
         </div>
 

@@ -55,6 +55,12 @@ export const site = {
     phoneHref: "+919172067107",
     location: "Solapur, Maharashtra, India.",
   },
+
+  /** FLARO's own Instagram page: footer, "Seen on Instagram" and JSON-LD. */
+  instagram: {
+    handle: "flarocosmetics",
+    url: "https://www.instagram.com/flarocosmetics/",
+  },
 } as const;
 
 /** Screen-reader suffix for every buy link. */

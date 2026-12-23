@@ -1,7 +1,8 @@
 import { forwardRef } from "react";
 import { Mail, MapPin, Phone } from "lucide-react";
 import { brand, contact, hero, nav } from "../content/flaro";
-import { site } from "../config/site";
+import { NEW_TAB_HINT, site } from "../config/site";
+import { InstagramIcon } from "./InstagramIcon";
 import { BuyLink } from "./BuyLink";
 import { Wordmark } from "./Header";
 
@@ -46,6 +47,19 @@ export const Footer = forwardRef<HTMLElement>(function Footer(_, ref) {
                 <Phone aria-hidden="true" className="size-4 shrink-0" strokeWidth={1.75} />
                 <span className="sr-only">Phone: </span>
                 {c.phoneDisplay}
+              </a>
+            </li>
+            <li>
+              <a
+                href={site.instagram.url}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="flex items-center gap-3 font-medium underline decoration-hairline underline-offset-4 hover:decoration-label"
+              >
+                <InstagramIcon className="size-4 shrink-0" />
+                <span className="sr-only">Instagram: </span>
+                @{site.instagram.handle}
+                <span className="sr-only"> {NEW_TAB_HINT}</span>
               </a>
             </li>
             <li className="flex items-center gap-3 text-graphite">

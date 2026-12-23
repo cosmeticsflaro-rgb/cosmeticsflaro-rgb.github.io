@@ -255,7 +255,6 @@ export const productInformation: ReadonlyArray<readonly [string, string]> = [
   ["Suitable For", "All Hair Types"],
   ["Attributes", "Vegan | Sulfate-Free | Paraben-Free"],
   ["Country", "India"],
-  ["Manufacturing Licence No.", "GC/228-A"],
   ["Shelf Life", "Best Before 36 Months from the date of manufacture"],
   ["Storage", "Store in a cool, dry place away from direct sunlight."],
   [
