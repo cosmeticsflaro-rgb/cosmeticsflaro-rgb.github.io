@@ -279,16 +279,6 @@ export const marketedBy = {
   ],
 } as const;
 
-export const manufacturedBy = {
-  heading: "Manufactured by",
-  lines: [
-    "GREENLEAF COSMECEUTICS",
-    "51–52, Silver Industrial Estate",
-    "Changodar, Ahmedabad",
-    "Gujarat – 382213, India",
-  ],
-} as const;
-
 /** [C-15] */
 export const contact = {
   heading: "Contact FLARO",

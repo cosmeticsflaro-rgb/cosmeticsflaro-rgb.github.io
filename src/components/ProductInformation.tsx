@@ -1,4 +1,4 @@
-import { manufacturedBy, marketedBy, productInformation } from "../content/flaro";
+import { marketedBy, productInformation } from "../content/flaro";
 
 export function ProductInformation() {
   return (
@@ -18,19 +18,17 @@ export function ProductInformation() {
           </dl>
         </div>
 
-        <div className="grid content-start gap-10 sm:grid-cols-2 lg:col-span-4 lg:col-start-9 lg:grid-cols-1 lg:pt-[5.5rem]">
-          {[marketedBy, manufacturedBy].map((block) => (
-            <div key={block.heading} className="border-t border-label pt-5">
-              <h3 className="text-sm font-semibold">{block.heading}</h3>
-              <address className="mt-3 not-italic leading-relaxed text-graphite">
-                {block.lines.map((line) => (
-                  <span key={line} className="block">
-                    {line}
-                  </span>
-                ))}
-              </address>
-            </div>
-          ))}
+        <div className="content-start lg:col-span-4 lg:col-start-9 lg:pt-[5.5rem]">
+          <div className="border-t border-label pt-5">
+            <h3 className="text-sm font-semibold">{marketedBy.heading}</h3>
+            <address className="mt-3 not-italic leading-relaxed text-graphite">
+              {marketedBy.lines.map((line) => (
+                <span key={line} className="block">
+                  {line}
+                </span>
+              ))}
+            </address>
+          </div>
         </div>
       </div>
     </section>
