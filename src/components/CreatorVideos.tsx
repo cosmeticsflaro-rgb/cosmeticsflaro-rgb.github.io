@@ -3,7 +3,7 @@ import { ArrowUpRight, Play } from "lucide-react";
 import { creatorVideos } from "../content/flaro";
 import { hasImage, imageSrc } from "../lib/images";
 import { NEW_TAB_HINT, site } from "../config/site";
-import { InstagramIcon } from "./InstagramIcon";
+import { InstagramIcon } from "./SocialIcons";
 
 type Item = (typeof creatorVideos.items)[number];
 

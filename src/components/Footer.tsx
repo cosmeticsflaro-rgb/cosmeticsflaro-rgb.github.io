@@ -2,7 +2,7 @@ import { forwardRef } from "react";
 import { Mail, MapPin, Phone } from "lucide-react";
 import { brand, contact, hero, nav } from "../content/flaro";
 import { NEW_TAB_HINT, site } from "../config/site";
-import { InstagramIcon } from "./InstagramIcon";
+import { FacebookIcon, InstagramIcon } from "./SocialIcons";
 import { BuyLink } from "./BuyLink";
 import { Wordmark } from "./Header";
 
@@ -59,6 +59,18 @@ export const Footer = forwardRef<HTMLElement>(function Footer(_, ref) {
                 <InstagramIcon className="size-4 shrink-0" />
                 <span className="sr-only">Instagram: </span>
                 @{site.instagram.handle}
+                <span className="sr-only"> {NEW_TAB_HINT}</span>
+              </a>
+            </li>
+            <li>
+              <a
+                href={site.facebook.url}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="flex items-center gap-3 font-medium underline decoration-hairline underline-offset-4 hover:decoration-label"
+              >
+                <FacebookIcon className="size-4 shrink-0" />
+                FLARO on Facebook
                 <span className="sr-only"> {NEW_TAB_HINT}</span>
               </a>
             </li>

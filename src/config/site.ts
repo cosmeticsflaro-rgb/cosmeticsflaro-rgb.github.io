@@ -61,6 +61,11 @@ export const site = {
     handle: "flarocosmetics",
     url: "https://www.instagram.com/flarocosmetics/",
   },
+
+  /** FLARO's Facebook page (it has no username yet, so the address uses its ID): footer and JSON-LD. */
+  facebook: {
+    url: "https://www.facebook.com/people/FLARO/61592608236746/",
+  },
 } as const;
 
 /** Screen-reader suffix for every buy link. */

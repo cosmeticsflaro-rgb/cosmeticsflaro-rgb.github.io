@@ -34,7 +34,7 @@ export function seo(): Plugin {
           "@context": "https://schema.org",
           "@type": "Product",
           name: site.product.name,
-          brand: { "@type": "Brand", name: site.brand, sameAs: [site.instagram.url] },
+          brand: { "@type": "Brand", name: site.brand, sameAs: [site.instagram.url, site.facebook.url] },
           image: [abs(site.product.image)],
           description: product.description.join(" "),
           category: "Shampoo",
